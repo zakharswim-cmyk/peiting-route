@@ -1,63 +1,34 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Station 6 – Gumpen Dorfweiher – Peiting</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station 6 – Gumpen Dorfweiher – Peiting</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="route">Glocken, Geschichte und Gelato · Station 6 von 8</div>
-    <h1>Gumpen Dorfweiher</h1>
-    <div class="dots"><span></span><span></span><span></span><span></span><span></span><span class="aktiv"></span><span></span><span></span></div>
-  </header>
-
-  <main>
-    <!-- Foto später: diese Zeile löschen und die nächste aktivieren -->
-    <div class="foto platzhalter">Platz für Foto / 360°-Bild</div>
-    <!-- <img class="foto" src="images/station6.jpg" alt="Gumpen Dorfweiher"> -->
-
-    <div class="chips">
-      <div class="chip"><small>Dauer</small><strong>ca. __ Min.</strong></div>
-      <div class="chip"><small>Länge</small><strong>ca. __ m</strong></div>
-    </div>
-
-    <section class="karte">
-      <h2>Kurzinfo</h2>
-      <p>Idyllischer Weiher mit vielen Wasservögeln (Enten, Gänse) und einem angelegten Rundweg. Abfallkörbe sind vorhanden.</p>
-    </section>
-
-    <section class="karte zielgruppe">
-      <h2>Für wen passt das?</h2>
-      <p>Zum Durchatmen für alle, die nach der Geschichte etwas Natur und Sitzbänke genießen möchten.</p>
-    </section>
-
-    <section class="karte nachhaltig">
-      <h2>Nachhaltigkeitshinweis</h2>
-      <p>Wichtig: Die Tiere dürfen nicht gefüttert werden! Müll bitte in die Abfallkörbe.</p>
-    </section>
-
-    <section class="karte">
-      <h2>Orientierung</h2>
-      <div class="foto kartenbild platzhalter">Platz für Karte</div>
-      <p style="margin-top:10px">Wie geht es zum Museum im Klösterle? Wegbeschreibung hier ergänzen.</p>
-    </section>
-
-    <section class="zusatz">
-      <h2>💡 Zusatzidee</h2>
-      <div class="frage">Welche Wasservögel kann man hier sehen – und was ist verboten?</div>
-      <!-- Audio später: <audio controls src="audio/station6.mp3"></audio> -->
-      <details>
-        <summary>Antwort anzeigen</summary>
-        <p>Enten und Gänse – füttern ist verboten.</p>
-      </details>
-    </section>
-
-    <nav class="navigation">
-      <a class="zurueck" href="station5.html">← Zurück</a>
-      <a class="weiter" href="station7.html">Weiter →</a>
-    </nav>
-  </main>
+<header class="kopf">
+  <div class="route">Glocken, Geschichte und Gelato</div>
+  <h1>Gumpen Dorfweiher</h1>
+  <div class="status"><span>Station 6 von 8</span><div class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div></div>
+</header>
+<main>
+  <!-- Foto: einfach als images/station6.jpg hochladen – es erscheint automatisch -->
+  <div class="hero"><span class="emoji">🦆</span><img src="images/station6.jpg" alt="Gumpen Dorfweiher" loading="lazy" onerror="this.remove()"></div>
+  <p class="teaser">Zeit für Natur: Wasservögel, Rundweg und Sitzbänke nach so viel Geschichte.</p>
+  <div class="chips"><span class="chip">⏱️ ca. 20 Min.</span><span class="chip">Rundweg</span><span class="chip">Nicht füttern</span></div>
+  <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Ein idyllischer Weiher mit vielen Wasservögeln wie Enten und Gänsen und einem angelegten Rundweg. Im Sommer findet hier jedes Jahr die beliebte Serenade am Gumpen statt.</p></div></details>
+  <details class="acc"><summary><span class="ai">👥</span>Für wen passt das?</summary><div class="ab"><p>Zum Durchatmen für alle, die nach der Geschichte etwas Natur und Sitzbänke genießen möchten.</p></div></details>
+  <details class="acc"><summary><span class="ai">💡</span>Gut zu wissen</summary><div class="ab"><ul><li>Abfallkörbe sind vorhanden</li><li>Rundweg um den Weiher</li><li><b>Tiere bitte nicht füttern!</b></li></ul></div></details>
+  <details class="acc"><summary><span class="ai">🌱</span>Nachhaltig unterwegs</summary><div class="ab"><p>Die Tiere dürfen nicht gefüttert werden. Müll gehört in die Abfallkörbe.</p></div></details>
+  <section class="weg">
+    <h2>🧭 Weiter geht’s</h2>
+    <!-- Kartenbild: images/weg6.jpg hochladen, erscheint automatisch -->
+    <div class="mapimg"><img src="images/weg6.jpg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <p>Als Nächstes: das Museum im Klösterle.</p>
+    <!-- Wegbeschreibung hier ergänzen -->
+  </section>
+</main>
+<nav class="leiste"><a class="zurueck" href="station5.html">← Zurück</a><a class="weiter" href="station7.html">Nächste Station →</a></nav>
 </body>
 </html>

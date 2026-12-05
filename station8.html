@@ -1,63 +1,34 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Station 8 – Eisdiele Pinocchio – Peiting</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station 8 – Eisdiele Pinocchio – Peiting</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="route">Glocken, Geschichte und Gelato · Station 8 von 8</div>
-    <h1>Eisdiele Pinocchio</h1>
-    <div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span class="aktiv"></span></div>
-  </header>
-
-  <main>
-    <!-- Foto später: diese Zeile löschen und die nächste aktivieren -->
-    <div class="foto platzhalter">Platz für Foto / 360°-Bild</div>
-    <!-- <img class="foto" src="images/station8.jpg" alt="Eisdiele Pinocchio"> -->
-
-    <div class="chips">
-      <div class="chip"><small>Dauer</small><strong>ca. __ Min.</strong></div>
-      <div class="chip"><small>Länge</small><strong>ca. __ m</strong></div>
-    </div>
-
-    <section class="karte">
-      <h2>Kurzinfo</h2>
-      <p>Optionaler Abschluss der Tour direkt am Hauptplatz. Nur von Februar bis Oktober geöffnet.</p>
-    </section>
-
-    <section class="karte zielgruppe">
-      <h2>Für wen passt das?</h2>
-      <p>Die süße Belohnung für alle – ideal zum Ausklang auf dem Hauptplatz.</p>
-    </section>
-
-    <section class="karte nachhaltig">
-      <h2>Nachhaltigkeitshinweis</h2>
-      <p>Eisbecher und Verpackungen bitte in den Abfallkörben am Hauptplatz entsorgen.</p>
-    </section>
-
-    <section class="karte">
-      <h2>Orientierung</h2>
-      <div class="foto kartenbild platzhalter">Platz für Karte</div>
-      <p style="margin-top:10px">Zurück zum Start: Café Central ist nur wenige Schritte entfernt. Wegbeschreibung hier ergänzen.</p>
-    </section>
-
-    <section class="zusatz">
-      <h2>💡 Zusatzidee</h2>
-      <div class="frage">In welchen Monaten hat die Eisdiele geöffnet?</div>
-      <!-- Audio später: <audio controls src="audio/station8.mp3"></audio> -->
-      <details>
-        <summary>Antwort anzeigen</summary>
-        <p>Von Februar bis Oktober.</p>
-      </details>
-    </section>
-
-    <nav class="navigation">
-      <a class="zurueck" href="station7.html">← Zurück</a>
-      <a class="weiter" href="index.html">Geschafft! ✓</a>
-    </nav>
-  </main>
+<header class="kopf">
+  <div class="route">Glocken, Geschichte und Gelato</div>
+  <h1>Eisdiele Pinocchio</h1>
+  <div class="status"><span>Station 8 von 8</span><div class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div>
+</header>
+<main>
+  <!-- Foto: einfach als images/station8.jpg hochladen – es erscheint automatisch -->
+  <div class="hero"><span class="emoji">🍦</span><img src="images/station8.jpg" alt="Eisdiele Pinocchio" loading="lazy" onerror="this.remove()"></div>
+  <p class="teaser">Der süße Schlusspunkt – bei den Peitingern vor allem für den Erdbeerbecher beliebt.</p>
+  <div class="chips"><span class="chip">⏱️ ca. 20 Min.</span><span class="chip">Februar–Oktober</span><span class="chip">Direkt an der Kirche</span></div>
+  <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Der optionale Abschluss der Tour liegt direkt am Hauptplatz, gleich bei der Kirche. Ein Eisbecher ist die verdiente Belohnung nach der Runde.</p></div></details>
+  <details class="acc"><summary><span class="ai">👥</span>Für wen passt das?</summary><div class="ab"><p>Die süße Belohnung für alle – ideal zum Ausklang auf dem Hauptplatz.</p></div></details>
+  <details class="acc"><summary><span class="ai">💡</span>Gut zu wissen</summary><div class="ab"><ul><li>Saison: Februar bis Oktober</li><li>Im Winter geschlossen – dann lohnt sich ein Stopp im Café Central</li></ul></div></details>
+  <details class="acc"><summary><span class="ai">🌱</span>Nachhaltig unterwegs</summary><div class="ab"><p>Eisbecher und Verpackungen bitte in den Abfallkörben am Hauptplatz entsorgen.</p></div></details>
+  <section class="weg">
+    <h2>🧭 Weiter geht’s</h2>
+    <!-- Kartenbild: images/weg8.jpg hochladen, erscheint automatisch -->
+    <div class="mapimg"><img src="images/weg8.jpg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <p>Geschafft! Zurück zum Start: Das Café Central ist nur wenige Schritte entfernt.</p>
+    <!-- Wegbeschreibung hier ergänzen -->
+  </section>
+</main>
+<nav class="leiste"><a class="zurueck" href="station7.html">← Zurück</a><a class="weiter" href="index.html">Geschafft! ✓</a></nav>
 </body>
 </html>

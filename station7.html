@@ -1,63 +1,34 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Station 7 – Museum im Klösterle – Peiting</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station 7 – Museum im Klösterle – Peiting</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="route">Glocken, Geschichte und Gelato · Station 7 von 8</div>
-    <h1>Museum im Klösterle</h1>
-    <div class="dots"><span></span><span></span><span></span><span></span><span></span><span></span><span class="aktiv"></span><span></span></div>
-  </header>
-
-  <main>
-    <!-- Foto später: diese Zeile löschen und die nächste aktivieren -->
-    <div class="foto platzhalter">Platz für Foto / 360°-Bild</div>
-    <!-- <img class="foto" src="images/station7.jpg" alt="Museum im Klösterle"> -->
-
-    <div class="chips">
-      <div class="chip"><small>Dauer</small><strong>ca. __ Min.</strong></div>
-      <div class="chip"><small>Länge</small><strong>ca. __ m</strong></div>
-    </div>
-
-    <section class="karte">
-      <h2>Kurzinfo</h2>
-      <p>Themenbereiche zur Peitinger Geschichte: Bergbau, Jagd, Fischerei, Sakrales u. v. m. Eintritt frei. Geöffnet nur mittwochs 14–17 Uhr (Sondertermine auf Anfrage bei der Touristinfo).</p>
-    </section>
-
-    <section class="karte zielgruppe">
-      <h2>Für wen passt das?</h2>
-      <p>Das Highlight für Geschichtsinteressierte – hier wird die Ortsgeschichte greifbar.</p>
-    </section>
-
-    <section class="karte nachhaltig">
-      <h2>Nachhaltigkeitshinweis</h2>
-      <p>Eintritt frei – Rücksicht auf Ausstellungsstücke und andere Besucher nehmen.</p>
-    </section>
-
-    <section class="karte">
-      <h2>Orientierung</h2>
-      <div class="foto kartenbild platzhalter">Platz für Karte</div>
-      <p style="margin-top:10px">Wie geht es zur Eisdiele Pinocchio am Hauptplatz? Wegbeschreibung hier ergänzen.</p>
-    </section>
-
-    <section class="zusatz">
-      <h2>💡 Zusatzidee</h2>
-      <div class="frage">An welchem Wochentag ist das Museum regulär geöffnet?</div>
-      <!-- Audio später: <audio controls src="audio/station7.mp3"></audio> -->
-      <details>
-        <summary>Antwort anzeigen</summary>
-        <p>Mittwochs, 14–17 Uhr.</p>
-      </details>
-    </section>
-
-    <nav class="navigation">
-      <a class="zurueck" href="station6.html">← Zurück</a>
-      <a class="weiter" href="station8.html">Weiter →</a>
-    </nav>
-  </main>
+<header class="kopf">
+  <div class="route">Glocken, Geschichte und Gelato</div>
+  <h1>Museum im Klösterle</h1>
+  <div class="status"><span>Station 7 von 8</span><div class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div></div>
+</header>
+<main>
+  <!-- Foto: einfach als images/station7.jpg hochladen – es erscheint automatisch -->
+  <div class="hero"><span class="emoji">🏛️</span><img src="images/station7.jpg" alt="Museum im Klösterle" loading="lazy" onerror="this.remove()"></div>
+  <p class="teaser">Von den Welfen über die Römer bis zum Bergbau – Peitings Geschichte zum Anfassen.</p>
+  <div class="chips"><span class="chip">⏱️ ca. 40 Min.</span><span class="chip">Eintritt frei</span><span class="chip">Mittwochs 14–17 Uhr</span></div>
+  <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Das Museum zeigt Themenbereiche zur Peitinger Geschichte: Bergbau, Jagd, Fischerei, Sakrales und vieles mehr. Zu sehen sind unter anderem ein Modell der Welfenburg und Funde aus römischer Zeit.</p></div></details>
+  <details class="acc"><summary><span class="ai">👥</span>Für wen passt das?</summary><div class="ab"><p>Das Highlight für Geschichtsinteressierte – hier wird die Ortsgeschichte greifbar.</p></div></details>
+  <details class="acc"><summary><span class="ai">💡</span>Gut zu wissen</summary><div class="ab"><ul><li>Eintritt frei</li><li><b>Regulär nur mittwochs, 14–17 Uhr</b></li><li>Sondertermine auf Anfrage bei der Touristinfo</li><li>Direkt daneben: die Rokoko-Wallfahrtskirche Maria Egg</li></ul></div></details>
+  <details class="acc"><summary><span class="ai">🌱</span>Nachhaltig unterwegs</summary><div class="ab"><p>Nimm Rücksicht auf die Ausstellungsstücke und andere Besucher.</p></div></details>
+  <section class="weg">
+    <h2>🧭 Weiter geht’s</h2>
+    <!-- Kartenbild: images/weg7.jpg hochladen, erscheint automatisch -->
+    <div class="mapimg"><img src="images/weg7.jpg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <p>Als Nächstes: der süße Abschluss – die Eisdiele Pinocchio am Hauptplatz.</p>
+    <!-- Wegbeschreibung hier ergänzen -->
+  </section>
+</main>
+<nav class="leiste"><a class="zurueck" href="station6.html">← Zurück</a><a class="weiter" href="station8.html">Nächste Station →</a></nav>
 </body>
 </html>

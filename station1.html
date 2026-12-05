@@ -1,63 +1,34 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Station 1 – Café Central Bistro Bar – Peiting</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station 1 – Café Central Bistro Bar – Peiting</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="route">Glocken, Geschichte und Gelato · Station 1 von 8</div>
-    <h1>Café Central Bistro Bar</h1>
-    <div class="dots"><span class="aktiv"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-  </header>
-
-  <main>
-    <!-- Foto später: diese Zeile löschen und die nächste aktivieren -->
-    <div class="foto platzhalter">Platz für Foto / 360°-Bild</div>
-    <!-- <img class="foto" src="images/station1.jpg" alt="Café Central Bistro Bar"> -->
-
-    <div class="chips">
-      <div class="chip"><small>Dauer</small><strong>ca. __ Min.</strong></div>
-      <div class="chip"><small>Länge</small><strong>ca. __ m</strong></div>
-    </div>
-
-    <section class="karte">
-      <h2>Kurzinfo</h2>
-      <p>Start- oder Einkehrmöglichkeit mit warmen Speisen und selbstgemachten Kuchen – 160 Plätze innen, 100 auf der Terrasse. Geöffnet Di–So 10–24 Uhr, viele Parkplätze in der Nähe.</p>
-    </section>
-
-    <section class="karte zielgruppe">
-      <h2>Für wen passt das?</h2>
-      <p>Perfekt zum Ankommen: Wer die Tour mit einem Kaffee beginnt, startet entspannt – gut für alle, die Zeit und Sitzplätze schätzen.</p>
-    </section>
-
-    <section class="karte nachhaltig">
-      <h2>Nachhaltigkeitshinweis</h2>
-      <p>Kommt zu Fuß oder mit dem Rad, wenn möglich, und lasst keinen Müll zurück. Achtung: keine Kartenzahlung – der Bankautomat ist direkt daneben.</p>
-    </section>
-
-    <section class="karte">
-      <h2>Orientierung</h2>
-      <div class="foto kartenbild platzhalter">Platz für Karte</div>
-      <p style="margin-top:10px">Wie geht es zum Kriegerdenkmal? Wegbeschreibung hier ergänzen (Richtung Hauptplatz).</p>
-    </section>
-
-    <section class="zusatz">
-      <h2>💡 Zusatzidee</h2>
-      <div class="frage">Wie viele Sitzplätze hat das Café insgesamt (innen + Terrasse)?</div>
-      <!-- Audio später: <audio controls src="audio/station1.mp3"></audio> -->
-      <details>
-        <summary>Antwort anzeigen</summary>
-        <p>260 – 160 innen und 100 auf der Terrasse.</p>
-      </details>
-    </section>
-
-    <nav class="navigation">
-      <a class="zurueck" href="index.html">← Zurück</a>
-      <a class="weiter" href="station2.html">Weiter →</a>
-    </nav>
-  </main>
+<header class="kopf">
+  <div class="route">Glocken, Geschichte und Gelato</div>
+  <h1>Café Central Bistro Bar</h1>
+  <div class="status"><span>Station 1 von 8</span><div class="progress"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div>
+</header>
+<main>
+  <!-- Foto: einfach als images/station1.jpg hochladen – es erscheint automatisch -->
+  <div class="hero"><span class="emoji">☕</span><img src="images/station1.jpg" alt="Café Central Bistro Bar" loading="lazy" onerror="this.remove()"></div>
+  <p class="teaser">Hier startet dein Rundweg – am besten mit einem Kaffee und einem Stück selbstgemachtem Kuchen.</p>
+  <div class="chips"><span class="chip">⏱️ ca. 25 Min.</span><span class="chip">Di–So 10–24 Uhr</span><span class="chip">Nur Barzahlung</span></div>
+  <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Start- oder Einkehrmöglichkeit mit warmen Speisen und selbstgemachten Kuchen. Es gibt 160 Plätze drinnen und 100 auf der Terrasse – hier findet jeder einen Platz, bevor es losgeht.</p></div></details>
+  <details class="acc"><summary><span class="ai">👥</span>Für wen passt das?</summary><div class="ab"><p>Ideal zum Ankommen: Wer die Tour entspannt beginnt, hat die nötige Ruhe für den Rundweg. Gut für alle, die Zeit und Sitzplätze schätzen.</p></div></details>
+  <details class="acc"><summary><span class="ai">💡</span>Gut zu wissen</summary><div class="ab"><ul><li>Geöffnet Dienstag bis Sonntag, 10–24 Uhr</li><li><b>Keine Kartenzahlung</b> – der Bankautomat steht direkt daneben</li><li>Viele Parkplätze in der Nähe</li></ul></div></details>
+  <details class="acc"><summary><span class="ai">🌱</span>Nachhaltig unterwegs</summary><div class="ab"><p>Komm wenn möglich zu Fuß oder mit dem Rad und lass keinen Müll zurück.</p></div></details>
+  <section class="weg">
+    <h2>🧭 Weiter geht’s</h2>
+    <!-- Kartenbild: images/weg1.jpg hochladen, erscheint automatisch -->
+    <div class="mapimg"><img src="images/weg1.jpg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <p>Geh in Richtung Hauptplatz – dort wartet das Kriegerdenkmal.</p>
+    <!-- Wegbeschreibung hier ergänzen -->
+  </section>
+</main>
+<nav class="leiste"><a class="zurueck" href="index.html">← Zurück</a><a class="weiter" href="station2.html">Nächste Station →</a></nav>
 </body>
 </html>

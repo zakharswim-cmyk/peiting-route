@@ -1,63 +1,52 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Glocken, Geschichte und Gelato – Peiting</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="start.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glocken, Geschichte und Gelato – Themenweg Peiting</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
+<body class="start">
+<section class="cover">
+  <!-- Video: als video/route.mp4 hochladen, startet automatisch. Vorschaubild optional: images/start.jpg -->
+  <video autoplay muted loop playsinline poster="images/start.jpg"><source src="video/route.mp4" type="video/mp4" onerror="this.parentNode.remove()"></video>
+  <div class="cover-text">
     <div class="route">Themenweg Peiting</div>
     <h1>Glocken, Geschichte und Gelato</h1>
-  </header>
-
-  <main>
-    <!-- Video später: Platzhalter löschen und die video-Zeile aktivieren -->
-    <div class="foto platzhalter">Platz für Routenvideo</div>
-    <!-- <video class="foto" src="video/route.mp4" poster="images/start.jpg" autoplay muted loop playsinline controls></video> -->
-
-    <div class="chips">
-      <div class="chip"><small>Dauer</small><strong>2,5–3,5 Std.</strong></div>
-      <div class="chip"><small>Stationen</small><strong>8</strong></div>
-      <div class="chip"><small>Länge</small><strong>ca. __ km</strong></div>
-    </div>
-
-    <section class="karte zielgruppe">
-      <h2>Für wen ist die Tour?</h2>
-      <p>Für <strong>Geschichtsinteressierte</strong>, Einheimische und Tagesausflügler, die einen entspannten Rundweg suchen. Leicht zu gehen, mit vielen Sitzmöglichkeiten.</p>
-    </section>
-
-    <section class="karte">
-      <h2>Das erwartet dich</h2>
-      <p>Von der Kirche mit 1000-jährigem Turm über die Lourdes-Grotte bis zum Eis am Hauptplatz: eine Runde durch Peitings Geschichte.</p>
-    </section>
-
-    <section class="karte">
-      <h2>Praktische Infos</h2>
-      <ul class="infos">
-        <li>☕ Café Central: Di–So 10–24 Uhr, <b>nur Barzahlung</b></li>
-        <li>🏛️ Museum im Klösterle: nur <b>mittwochs 14–17 Uhr</b></li>
-        <li>🍦 Eisdiele Pinocchio: Februar bis Oktober</li>
-        <li>🪜 Mariengrotte: 78 Stufen</li>
-      </ul>
-    </section>
-
-    <section class="karte nachhaltig">
-      <h2>Unsere Bitte</h2>
-      <p>Auf den Wegen bleiben, Müll in die Abfallkörbe, Tiere nicht füttern.</p>
-    </section>
-
-    <section class="karte">
-      <h2>Alle Stationen</h2>
-      <ol class="stationen"><li><a href="station1.html"><b>1</b> Café Central Bistro Bar</a></li><li><a href="station2.html"><b>2</b> Kriegerdenkmal am Hauptplatz</a></li><li><a href="station3.html"><b>3</b> Pfarrkirche St. Michael</a></li><li><a href="station4.html"><b>4</b> Mariengrotte (Lourdes-Grotte)</a></li><li><a href="station5.html"><b>5</b> Vertriebenenkapelle</a></li><li><a href="station6.html"><b>6</b> Gumpen Dorfweiher</a></li><li><a href="station7.html"><b>7</b> Museum im Klösterle</a></li><li><a href="station8.html"><b>8</b> Eisdiele Pinocchio</a></li></ol>
-    </section>
-
-    <nav class="navigation">
-      <span></span>
-      <a class="weiter" href="station1.html">Tour starten →</a>
-    </nav>
-  </main>
+    <p>Eine Runde durch fast 1.000 Jahre Ortsgeschichte – und zum Schluss gibt’s Eis.</p>
+    <a class="cta" href="station1.html">Tour starten →</a>
+  </div>
+</section>
+<main>
+  <div class="fakten">
+    <div><strong>2,5–3,5 Std.</strong><small>Dauer</small></div>
+    <div><strong>8</strong><small>Stationen</small></div>
+    <div><strong>Leicht</strong><small>Rundweg</small></div>
+    <div><strong>Viele</strong><small>Sitzplätze</small></div>
+  </div>
+  <section class="karte zg">
+    <h2>👥 Für wen ist die Tour?</h2>
+    <p>Für <strong>Geschichtsinteressierte</strong>, Einheimische und Tagesausflügler, die einen entspannten Spaziergang suchen – leicht zu gehen, mit vielen Sitzmöglichkeiten.</p>
+  </section>
+  <section class="karte">
+    <h2>✨ Das erwartet dich</h2>
+    <ul class="highlights">
+      <li>⛪ Eine Kirche mit Turm aus dem 11. Jahrhundert</li>
+      <li>🕯️ Ein Stück Lourdes mit 78 Stufen</li>
+      <li>🌄 Aussicht, Weiher und Wasservögel</li>
+      <li>🏛️ Museum mit Welfen, Römern und Bergbau</li>
+      <li>🍦 Eis zum Abschluss am Hauptplatz</li>
+    </ul>
+  </section>
+  <h2 class="titel">Dein Weg in 8 Stationen</h2>
+  <ol class="zeitstrahl"><li><a href="station1.html"><b>1</b><span><strong>Café Central Bistro Bar</strong><small>Hier startet dein Rundweg – am besten mit einem Kaffee und einem Stück selbstgemachtem Kuchen.</small></span></a></li><li><a href="station2.html"><b>2</b><span><strong>Kriegerdenkmal am Hauptplatz</strong><small>Hier wird Geschichte persönlich: Jeder Name auf dem Denkmal gehörte zu einem Peitinger.</small></span></a></li><li><a href="station3.html"><b>3</b><span><strong>Pfarrkirche St. Michael</strong><small>Fast 1.000 Jahre unter einem Dach – vom Turm der Romanik bis zum Rokoko.</small></span></a></li><li><a href="station4.html"><b>4</b><span><strong>Mariengrotte (Lourdes-Grotte)</strong><small>78 Stufen zu einem Stück Frankreich mitten in Oberbayern.</small></span></a></li><li><a href="station5.html"><b>5</b><span><strong>Vertriebenenkapelle</strong><small>Ein Gedenkort mit Aussicht – ein guter Platz zum Durchatmen über Peiting.</small></span></a></li><li><a href="station6.html"><b>6</b><span><strong>Gumpen Dorfweiher</strong><small>Zeit für Natur: Wasservögel, Rundweg und Sitzbänke nach so viel Geschichte.</small></span></a></li><li><a href="station7.html"><b>7</b><span><strong>Museum im Klösterle</strong><small>Von den Welfen über die Römer bis zum Bergbau – Peitings Geschichte zum Anfassen.</small></span></a></li><li><a href="station8.html"><b>8</b><span><strong>Eisdiele Pinocchio</strong><small>Der süße Schlusspunkt – bei den Peitingern vor allem für den Erdbeerbecher beliebt.</small></span></a></li></ol>
+  <section class="karte tipp">
+    <h2>📅 Der beste Tag</h2>
+    <p>Am schönsten ist die Tour <strong>mittwochs zwischen Februar und Oktober</strong> – dann haben Museum (14–17 Uhr) und Eisdiele geöffnet. Plane die Ankunft im Museum vor 16 Uhr ein.</p>
+  </section>
+  <details class="acc"><summary><span class="ai">ℹ️</span>Praktische Infos</summary><div class="ab"><ul><li>☕ Café Central: Di–So 10–24 Uhr, <b>nur Barzahlung</b> (Bankautomat daneben)</li><li>🏛️ Museum im Klösterle: <b>mittwochs 14–17 Uhr</b>, Eintritt frei</li><li>🍦 Eisdiele Pinocchio: Februar bis Oktober</li><li>🪜 Mariengrotte: 78 Stufen, nicht barrierefrei</li><li>🅿️ Viele Parkplätze beim Café Central</li></ul></div></details>
+  <details class="acc"><summary><span class="ai">🌱</span>Unsere Bitte</summary><div class="ab"><p>Bleib auf den Wegen, wirf Müll in die Abfallkörbe und füttere keine Tiere. An den Gedenkorten bitten wir um Ruhe und Respekt.</p></div></details>
+</main>
+<nav class="leiste"><span></span><a class="weiter" href="station1.html">Tour starten →</a></nav>
 </body>
 </html>

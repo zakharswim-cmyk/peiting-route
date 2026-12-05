@@ -1,63 +1,34 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Station 4 – Mariengrotte (Lourdes-Grotte) – Peiting</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station 4 – Mariengrotte (Lourdes-Grotte) – Peiting</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="route">Glocken, Geschichte und Gelato · Station 4 von 8</div>
-    <h1>Mariengrotte (Lourdes-Grotte)</h1>
-    <div class="dots"><span></span><span></span><span></span><span class="aktiv"></span><span></span><span></span><span></span><span></span></div>
-  </header>
-
-  <main>
-    <!-- Foto später: diese Zeile löschen und die nächste aktivieren -->
-    <div class="foto platzhalter">Platz für Foto / 360°-Bild</div>
-    <!-- <img class="foto" src="images/station4.jpg" alt="Mariengrotte (Lourdes-Grotte)"> -->
-
-    <div class="chips">
-      <div class="chip"><small>Dauer</small><strong>ca. __ Min.</strong></div>
-      <div class="chip"><small>Länge</small><strong>ca. __ m</strong></div>
-    </div>
-
-    <section class="karte">
-      <h2>Kurzinfo</h2>
-      <p>1896 von der Pfarrgemeinde errichtete, originalgetreue Nachbildung der berühmten Grotte von Lourdes. Der Zugang vom Ort führt über eine steinerne Treppe mit 78 Stufen.</p>
-    </section>
-
-    <section class="karte zielgruppe">
-      <h2>Für wen passt das?</h2>
-      <p>Ein ruhiger Ort für Besinnung und Geschichte. Die 78 Stufen sind nicht barrierefrei – Pause einplanen.</p>
-    </section>
-
-    <section class="karte nachhaltig">
-      <h2>Nachhaltigkeitshinweis</h2>
-      <p>Auf den Wegen und Treppen bleiben, Ruhe bewahren und Müll wieder mitnehmen.</p>
-    </section>
-
-    <section class="karte">
-      <h2>Orientierung</h2>
-      <div class="foto kartenbild platzhalter">Platz für Karte</div>
-      <p style="margin-top:10px">Wie geht es zur Vertriebenenkapelle? Wegbeschreibung hier ergänzen.</p>
-    </section>
-
-    <section class="zusatz">
-      <h2>💡 Zusatzidee</h2>
-      <div class="frage">Wie viele Stufen hat die Treppe zur Grotte?</div>
-      <!-- Audio später: <audio controls src="audio/station4.mp3"></audio> -->
-      <details>
-        <summary>Antwort anzeigen</summary>
-        <p>78 Stufen.</p>
-      </details>
-    </section>
-
-    <nav class="navigation">
-      <a class="zurueck" href="station3.html">← Zurück</a>
-      <a class="weiter" href="station5.html">Weiter →</a>
-    </nav>
-  </main>
+<header class="kopf">
+  <div class="route">Glocken, Geschichte und Gelato</div>
+  <h1>Mariengrotte (Lourdes-Grotte)</h1>
+  <div class="status"><span>Station 4 von 8</span><div class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div>
+</header>
+<main>
+  <!-- Foto: einfach als images/station4.jpg hochladen – es erscheint automatisch -->
+  <div class="hero"><span class="emoji">🕯️</span><img src="images/station4.jpg" alt="Mariengrotte (Lourdes-Grotte)" loading="lazy" onerror="this.remove()"></div>
+  <p class="teaser">78 Stufen zu einem Stück Frankreich mitten in Oberbayern.</p>
+  <div class="chips"><span class="chip">⏱️ ca. 15 Min.</span><span class="chip">78 Stufen</span><span class="chip">Seit 1896</span></div>
+  <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>1896 baute die Pfarrgemeinde eine originalgetreue Nachbildung der berühmten Grotte von Lourdes. Der Zugang vom Ort führt über eine steinerne Treppe mit 78 Stufen – ein ruhiger Ort zum Innehalten.</p></div></details>
+  <details class="acc"><summary><span class="ai">👥</span>Für wen passt das?</summary><div class="ab"><p>Ein stiller Ort für Besinnung und Geschichte. Die Stufen sind nicht barrierefrei – plane eine Verschnaufpause ein.</p></div></details>
+  <details class="acc"><summary><span class="ai">💡</span>Gut zu wissen</summary><div class="ab"><ul><li>78 Stufen, nicht barrierefrei</li><li>Pause einplanen</li></ul></div></details>
+  <details class="acc"><summary><span class="ai">🌱</span>Nachhaltig unterwegs</summary><div class="ab"><p>Bleib auf Wegen und Treppen, bewahre die Ruhe und nimm deinen Müll wieder mit.</p></div></details>
+  <section class="weg">
+    <h2>🧭 Weiter geht’s</h2>
+    <!-- Kartenbild: images/weg4.jpg hochladen, erscheint automatisch -->
+    <div class="mapimg"><img src="images/weg4.jpg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <p>Als Nächstes: die Vertriebenenkapelle mit schönem Ausblick.</p>
+    <!-- Wegbeschreibung hier ergänzen -->
+  </section>
+</main>
+<nav class="leiste"><a class="zurueck" href="station3.html">← Zurück</a><a class="weiter" href="station5.html">Nächste Station →</a></nav>
 </body>
 </html>

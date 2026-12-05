@@ -1,63 +1,34 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Station 3 – Pfarrkirche St. Michael – Peiting</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Station 3 – Pfarrkirche St. Michael – Peiting</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <div class="route">Glocken, Geschichte und Gelato · Station 3 von 8</div>
-    <h1>Pfarrkirche St. Michael</h1>
-    <div class="dots"><span></span><span></span><span class="aktiv"></span><span></span><span></span><span></span><span></span><span></span></div>
-  </header>
-
-  <main>
-    <!-- Foto später: diese Zeile löschen und die nächste aktivieren -->
-    <div class="foto platzhalter">Platz für Foto / 360°-Bild</div>
-    <!-- <img class="foto" src="images/station3.jpg" alt="Pfarrkirche St. Michael"> -->
-
-    <div class="chips">
-      <div class="chip"><small>Dauer</small><strong>ca. __ Min.</strong></div>
-      <div class="chip"><small>Länge</small><strong>ca. __ m</strong></div>
-    </div>
-
-    <section class="karte">
-      <h2>Kurzinfo</h2>
-      <p>Ursprünglich im 11. Jahrhundert erbaut – der quadratische Tuffsteinturm stammt noch aus dieser Zeit. Später mehrfach umgestaltet: spätgotischer Chor und prächtige Innenausstattung im Rokoko-Stil.</p>
-    </section>
-
-    <section class="karte zielgruppe">
-      <h2>Für wen passt das?</h2>
-      <p>Für Geschichts- und Kunstinteressierte: Hier sieht man Romanik, Gotik und Rokoko an einem Ort.</p>
-    </section>
-
-    <section class="karte nachhaltig">
-      <h2>Nachhaltigkeitshinweis</h2>
-      <p>Beim Besuch bitte ruhig bleiben und Gottesdienste nicht stören.</p>
-    </section>
-
-    <section class="karte">
-      <h2>Orientierung</h2>
-      <div class="foto kartenbild platzhalter">Platz für Karte</div>
-      <p style="margin-top:10px">Wie geht es zur Mariengrotte? Wegbeschreibung hier ergänzen.</p>
-    </section>
-
-    <section class="zusatz">
-      <h2>💡 Zusatzidee</h2>
-      <div class="frage">Aus welchem Jahrhundert stammt der Turm der Kirche?</div>
-      <!-- Audio später: <audio controls src="audio/station3.mp3"></audio> -->
-      <details>
-        <summary>Antwort anzeigen</summary>
-        <p>Aus dem 11. Jahrhundert.</p>
-      </details>
-    </section>
-
-    <nav class="navigation">
-      <a class="zurueck" href="station2.html">← Zurück</a>
-      <a class="weiter" href="station4.html">Weiter →</a>
-    </nav>
-  </main>
+<header class="kopf">
+  <div class="route">Glocken, Geschichte und Gelato</div>
+  <h1>Pfarrkirche St. Michael</h1>
+  <div class="status"><span>Station 3 von 8</span><div class="progress"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div>
+</header>
+<main>
+  <!-- Foto: einfach als images/station3.jpg hochladen – es erscheint automatisch -->
+  <div class="hero"><span class="emoji">⛪</span><img src="images/station3.jpg" alt="Pfarrkirche St. Michael" loading="lazy" onerror="this.remove()"></div>
+  <p class="teaser">Fast 1.000 Jahre unter einem Dach – vom Turm der Romanik bis zum Rokoko.</p>
+  <div class="chips"><span class="chip">⏱️ ca. 20 Min.</span><span class="chip">Seit 1055</span><span class="chip">Romanik · Gotik · Rokoko</span></div>
+  <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Die Anfänge reichen ins Jahr 1055 zurück: Damals ließ Welf IV in Peiting eine neue Burg bauen und förderte offenbar auch den Bau einer großen Steinkirche. Der quadratische Tuffsteinturm stammt noch aus dem 11. Jahrhundert. Später wurde die Kirche mehrfach umgestaltet – es entstanden der spätgotische Chor und die prächtige Innenausstattung im Rokoko-Stil.</p></div></details>
+  <details class="acc"><summary><span class="ai">👥</span>Für wen passt das?</summary><div class="ab"><p>Für Geschichts- und Kunstinteressierte: Romanik, Gotik und Rokoko an einem einzigen Ort.</p></div></details>
+  <details class="acc"><summary><span class="ai">💡</span>Gut zu wissen</summary><div class="ab"><ul><li>Historisches Wahrzeichen im Ortskern</li><li>Achte beim Besuch auf Gottesdienste</li></ul></div></details>
+  <details class="acc"><summary><span class="ai">🌱</span>Nachhaltig unterwegs</summary><div class="ab"><p>Bitte ruhig bleiben und Gottesdienste nicht stören.</p></div></details>
+  <section class="weg">
+    <h2>🧭 Weiter geht’s</h2>
+    <!-- Kartenbild: images/weg3.jpg hochladen, erscheint automatisch -->
+    <div class="mapimg"><img src="images/weg3.jpg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <p>Als Nächstes wartet die Mariengrotte – der Zugang führt über die Treppe vom Ort aus.</p>
+    <!-- Wegbeschreibung hier ergänzen -->
+  </section>
+</main>
+<nav class="leiste"><a class="zurueck" href="station2.html">← Zurück</a><a class="weiter" href="station4.html">Nächste Station →</a></nav>
 </body>
 </html>
