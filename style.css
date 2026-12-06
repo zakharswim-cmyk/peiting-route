@@ -71,3 +71,12 @@ main{max-width:640px;margin:0 auto;padding:18px 16px}
 .zeitstrahl small{color:var(--grau);display:block;line-height:1.35}
 .start .acc{margin-top:14px}
 @media(min-width:700px){.cover{min-height:70vh}.cover h1{font-size:3rem}}
+/* Typografie der aufklappbaren Texte */
+.ab{font-family:Charter,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;font-size:1.06rem;line-height:1.75;letter-spacing:.005em;color:#2b3d52;hyphens:auto;-webkit-hyphens:auto;padding:0 18px 18px 18px;border-top:1px solid var(--hell);padding-top:14px;margin:0 0 0 0}
+.ab p{margin:0}
+.ab b,.ab strong{color:var(--dunkel);font-weight:700}
+.ab ul{list-style:none;padding:0;margin:0}
+.ab li{position:relative;padding:5px 0 5px 24px}
+.ab li::before{content:"";position:absolute;left:4px;top:.95em;width:8px;height:8px;border-radius:50%;background:var(--akzent)}
+.acc summary{font-size:1.02rem;letter-spacing:.01em}
+.teaser{font-family:Charter,"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:1.22rem;font-weight:600;font-style:italic;line-height:1.5}
