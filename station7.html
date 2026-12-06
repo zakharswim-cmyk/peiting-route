@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Station 7 – Museum im Klösterle – Peiting</title>
 <link rel="stylesheet" href="style.css">
+<script>function fb(i,p){var e=['jpg','JPG','JPEG','png','PNG','webp'],k=+(i.dataset.k||0);if(k<e.length){i.dataset.k=k+1;i.src=i.src.replace(/\.[a-zA-Z]+$/,'.'+e[k]);}else{var h=i.closest('.hero');if(h)h.classList.add('leer');if(p)i.parentNode.remove();else i.remove();}}</script>
 </head>
 <body>
 <header class="kopf">
@@ -14,7 +15,7 @@
 </header>
 <main>
   <!-- Foto: einfach als pictures/station7.jpeg hochladen – es erscheint automatisch -->
-  <div class="hero"><span class="emoji">🏛️</span><img src="pictures/station7.jpeg" alt="Museum im Klösterle" loading="lazy" onerror="this.remove()"></div>
+  <div class="hero"><span class="emoji">🏛️</span><img src="pictures/station7.jpeg" alt="Museum im Klösterle" onerror="fb(this)"></div>
   <p class="teaser">Von den Welfen über die Römer bis zum Bergbau – Peitings Geschichte zum Anfassen.</p>
   <div class="chips"><span class="chip">⏱️ ca. 40 Min.</span><span class="chip">Eintritt frei</span><span class="chip">Mittwochs 14–17 Uhr</span></div>
   <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Das Museum zeigt Themenbereiche zur Peitinger Geschichte: Bergbau, Jagd, Fischerei, Sakrales und vieles mehr. Zu sehen sind unter anderem ein Modell der Welfenburg und Funde aus römischer Zeit.</p></div></details>
@@ -24,7 +25,7 @@
   <section class="weg">
     <h2>🧭 Weiter geht’s</h2>
     <!-- Kartenbild: pictures/weg7.jpeg hochladen, erscheint automatisch -->
-    <div class="mapimg"><img src="pictures/weg7.jpeg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <div class="mapimg"><img src="pictures/weg7.jpeg" alt="Karte zur nächsten Station" onerror="fb(this,1)"></div>
     <p>Als Nächstes: der süße Abschluss – die Eisdiele Pinocchio am Hauptplatz.</p>
     <!-- Wegbeschreibung hier ergänzen -->
   </section>

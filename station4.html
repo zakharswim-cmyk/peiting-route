@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Station 4 – Mariengrotte (Lourdes-Grotte) – Peiting</title>
 <link rel="stylesheet" href="style.css">
+<script>function fb(i,p){var e=['jpg','JPG','JPEG','png','PNG','webp'],k=+(i.dataset.k||0);if(k<e.length){i.dataset.k=k+1;i.src=i.src.replace(/\.[a-zA-Z]+$/,'.'+e[k]);}else{var h=i.closest('.hero');if(h)h.classList.add('leer');if(p)i.parentNode.remove();else i.remove();}}</script>
 </head>
 <body>
 <header class="kopf">
@@ -14,7 +15,7 @@
 </header>
 <main>
   <!-- Foto: einfach als pictures/station4.jpeg hochladen – es erscheint automatisch -->
-  <div class="hero"><span class="emoji">🕯️</span><img src="pictures/station4.jpeg" alt="Mariengrotte (Lourdes-Grotte)" loading="lazy" onerror="this.remove()"></div>
+  <div class="hero"><span class="emoji">🕯️</span><img src="pictures/station4.jpeg" alt="Mariengrotte (Lourdes-Grotte)" onerror="fb(this)"></div>
   <p class="teaser">78 Stufen zu einem Stück Frankreich mitten in Oberbayern.</p>
   <div class="chips"><span class="chip">⏱️ ca. 15 Min.</span><span class="chip">78 Stufen</span><span class="chip">Seit 1896</span></div>
   <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>1896 baute die Pfarrgemeinde eine originalgetreue Nachbildung der berühmten Grotte von Lourdes. Der Zugang vom Ort führt über eine steinerne Treppe mit 78 Stufen – ein ruhiger Ort zum Innehalten.</p></div></details>
@@ -24,7 +25,7 @@
   <section class="weg">
     <h2>🧭 Weiter geht’s</h2>
     <!-- Kartenbild: pictures/weg4.jpeg hochladen, erscheint automatisch -->
-    <div class="mapimg"><img src="pictures/weg4.jpeg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <div class="mapimg"><img src="pictures/weg4.jpeg" alt="Karte zur nächsten Station" onerror="fb(this,1)"></div>
     <p>Als Nächstes: die Vertriebenenkapelle mit schönem Ausblick.</p>
     <!-- Wegbeschreibung hier ergänzen -->
   </section>

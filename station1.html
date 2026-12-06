@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Station 1 – Café Central Bistro Bar – Peiting</title>
 <link rel="stylesheet" href="style.css">
+<script>function fb(i,p){var e=['jpg','JPG','JPEG','png','PNG','webp'],k=+(i.dataset.k||0);if(k<e.length){i.dataset.k=k+1;i.src=i.src.replace(/\.[a-zA-Z]+$/,'.'+e[k]);}else{var h=i.closest('.hero');if(h)h.classList.add('leer');if(p)i.parentNode.remove();else i.remove();}}</script>
 </head>
 <body>
 <header class="kopf">
@@ -14,7 +15,7 @@
 </header>
 <main>
   <!-- Foto: einfach als pictures/station1.jpeg hochladen – es erscheint automatisch -->
-  <div class="hero"><span class="emoji">☕</span><img src="pictures/station1.jpeg" alt="Café Central Bistro Bar" loading="lazy" onerror="this.remove()"></div>
+  <div class="hero"><span class="emoji">☕</span><img src="pictures/station1.jpeg" alt="Café Central Bistro Bar" onerror="fb(this)"></div>
   <p class="teaser">Hier startet dein Rundweg – am besten mit einem Kaffee und einem Stück selbstgemachtem Kuchen.</p>
   <div class="chips"><span class="chip">⏱️ ca. 25 Min.</span><span class="chip">Di–So 10–24 Uhr</span><span class="chip">Nur Barzahlung</span></div>
   <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Start- oder Einkehrmöglichkeit mit warmen Speisen und selbstgemachten Kuchen. Es gibt 160 Plätze drinnen und 100 auf der Terrasse – hier findet jeder einen Platz, bevor es losgeht.</p></div></details>
@@ -24,7 +25,7 @@
   <section class="weg">
     <h2>🧭 Weiter geht’s</h2>
     <!-- Kartenbild: pictures/weg1.jpeg hochladen, erscheint automatisch -->
-    <div class="mapimg"><img src="pictures/weg1.jpeg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <div class="mapimg"><img src="pictures/weg1.jpeg" alt="Karte zur nächsten Station" onerror="fb(this,1)"></div>
     <p>Geh in Richtung Hauptplatz – dort wartet das Kriegerdenkmal.</p>
     <!-- Wegbeschreibung hier ergänzen -->
   </section>

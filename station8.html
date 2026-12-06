@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Station 8 – Eisdiele Pinocchio – Peiting</title>
 <link rel="stylesheet" href="style.css">
+<script>function fb(i,p){var e=['jpg','JPG','JPEG','png','PNG','webp'],k=+(i.dataset.k||0);if(k<e.length){i.dataset.k=k+1;i.src=i.src.replace(/\.[a-zA-Z]+$/,'.'+e[k]);}else{var h=i.closest('.hero');if(h)h.classList.add('leer');if(p)i.parentNode.remove();else i.remove();}}</script>
 </head>
 <body>
 <header class="kopf">
@@ -14,7 +15,7 @@
 </header>
 <main>
   <!-- Foto: einfach als pictures/station8.jpeg hochladen – es erscheint automatisch -->
-  <div class="hero"><span class="emoji">🍦</span><img src="pictures/station8.jpeg" alt="Eisdiele Pinocchio" loading="lazy" onerror="this.remove()"></div>
+  <div class="hero"><span class="emoji">🍦</span><img src="pictures/station8.jpeg" alt="Eisdiele Pinocchio" onerror="fb(this)"></div>
   <p class="teaser">Der süße Schlusspunkt – bei den Peitingern vor allem für den Erdbeerbecher beliebt.</p>
   <div class="chips"><span class="chip">⏱️ ca. 20 Min.</span><span class="chip">Februar–Oktober</span><span class="chip">Direkt an der Kirche</span></div>
   <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Der optionale Abschluss der Tour liegt direkt am Hauptplatz, gleich bei der Kirche. Ein Eisbecher ist die verdiente Belohnung nach der Runde.</p></div></details>
@@ -24,7 +25,7 @@
   <section class="weg">
     <h2>🧭 Weiter geht’s</h2>
     <!-- Kartenbild: pictures/weg8.jpeg hochladen, erscheint automatisch -->
-    <div class="mapimg"><img src="pictures/weg8.jpeg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <div class="mapimg"><img src="pictures/weg8.jpeg" alt="Karte zur nächsten Station" onerror="fb(this,1)"></div>
     <p>Geschafft! Zurück zum Start: Das Café Central ist nur wenige Schritte entfernt.</p>
     <!-- Wegbeschreibung hier ergänzen -->
   </section>

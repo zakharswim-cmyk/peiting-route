@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Station 6 – Gumpen Dorfweiher – Peiting</title>
 <link rel="stylesheet" href="style.css">
+<script>function fb(i,p){var e=['jpg','JPG','JPEG','png','PNG','webp'],k=+(i.dataset.k||0);if(k<e.length){i.dataset.k=k+1;i.src=i.src.replace(/\.[a-zA-Z]+$/,'.'+e[k]);}else{var h=i.closest('.hero');if(h)h.classList.add('leer');if(p)i.parentNode.remove();else i.remove();}}</script>
 </head>
 <body>
 <header class="kopf">
@@ -14,7 +15,7 @@
 </header>
 <main>
   <!-- Foto: einfach als pictures/station6.jpeg hochladen – es erscheint automatisch -->
-  <div class="hero"><span class="emoji">🦆</span><img src="pictures/station6.jpeg" alt="Gumpen Dorfweiher" loading="lazy" onerror="this.remove()"></div>
+  <div class="hero"><span class="emoji">🦆</span><img src="pictures/station6.jpeg" alt="Gumpen Dorfweiher" onerror="fb(this)"></div>
   <p class="teaser">Zeit für Natur: Wasservögel, Rundweg und Sitzbänke nach so viel Geschichte.</p>
   <div class="chips"><span class="chip">⏱️ ca. 20 Min.</span><span class="chip">Rundweg</span><span class="chip">Nicht füttern</span></div>
   <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Ein idyllischer Weiher mit vielen Wasservögeln wie Enten und Gänsen und einem angelegten Rundweg. Im Sommer findet hier jedes Jahr die beliebte Serenade am Gumpen statt.</p></div></details>
@@ -24,7 +25,7 @@
   <section class="weg">
     <h2>🧭 Weiter geht’s</h2>
     <!-- Kartenbild: pictures/weg6.jpeg hochladen, erscheint automatisch -->
-    <div class="mapimg"><img src="pictures/weg6.jpeg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <div class="mapimg"><img src="pictures/weg6.jpeg" alt="Karte zur nächsten Station" onerror="fb(this,1)"></div>
     <p>Als Nächstes: das Museum im Klösterle.</p>
     <!-- Wegbeschreibung hier ergänzen -->
   </section>

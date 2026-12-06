@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Station 3 – Pfarrkirche St. Michael – Peiting</title>
 <link rel="stylesheet" href="style.css">
+<script>function fb(i,p){var e=['jpg','JPG','JPEG','png','PNG','webp'],k=+(i.dataset.k||0);if(k<e.length){i.dataset.k=k+1;i.src=i.src.replace(/\.[a-zA-Z]+$/,'.'+e[k]);}else{var h=i.closest('.hero');if(h)h.classList.add('leer');if(p)i.parentNode.remove();else i.remove();}}</script>
 </head>
 <body>
 <header class="kopf">
@@ -14,7 +15,7 @@
 </header>
 <main>
   <!-- Foto: einfach als pictures/station3.jpeg hochladen – es erscheint automatisch -->
-  <div class="hero"><span class="emoji">⛪</span><img src="pictures/station3.jpeg" alt="Pfarrkirche St. Michael" loading="lazy" onerror="this.remove()"></div>
+  <div class="hero"><span class="emoji">⛪</span><img src="pictures/station3.jpeg" alt="Pfarrkirche St. Michael" onerror="fb(this)"></div>
   <p class="teaser">Fast 1.000 Jahre unter einem Dach – vom Turm der Romanik bis zum Rokoko.</p>
   <div class="chips"><span class="chip">⏱️ ca. 20 Min.</span><span class="chip">Seit 1055</span><span class="chip">Romanik · Gotik · Rokoko</span></div>
   <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Die Anfänge reichen ins Jahr 1055 zurück: Damals ließ Welf IV in Peiting eine neue Burg bauen und förderte offenbar auch den Bau einer großen Steinkirche. Der quadratische Tuffsteinturm stammt noch aus dem 11. Jahrhundert. Später wurde die Kirche mehrfach umgestaltet – es entstanden der spätgotische Chor und die prächtige Innenausstattung im Rokoko-Stil.</p></div></details>
@@ -24,7 +25,7 @@
   <section class="weg">
     <h2>🧭 Weiter geht’s</h2>
     <!-- Kartenbild: pictures/weg3.jpeg hochladen, erscheint automatisch -->
-    <div class="mapimg"><img src="pictures/weg3.jpeg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <div class="mapimg"><img src="pictures/weg3.jpeg" alt="Karte zur nächsten Station" onerror="fb(this,1)"></div>
     <p>Als Nächstes wartet die Mariengrotte – der Zugang führt über die Treppe vom Ort aus.</p>
     <!-- Wegbeschreibung hier ergänzen -->
   </section>

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Station 2 – Kriegerdenkmal am Hauptplatz – Peiting</title>
 <link rel="stylesheet" href="style.css">
+<script>function fb(i,p){var e=['jpg','JPG','JPEG','png','PNG','webp'],k=+(i.dataset.k||0);if(k<e.length){i.dataset.k=k+1;i.src=i.src.replace(/\.[a-zA-Z]+$/,'.'+e[k]);}else{var h=i.closest('.hero');if(h)h.classList.add('leer');if(p)i.parentNode.remove();else i.remove();}}</script>
 </head>
 <body>
 <header class="kopf">
@@ -14,7 +15,7 @@
 </header>
 <main>
   <!-- Foto: einfach als pictures/station2.jpeg hochladen – es erscheint automatisch -->
-  <div class="hero"><span class="emoji">🕊️</span><img src="pictures/station2.jpeg" alt="Kriegerdenkmal am Hauptplatz" loading="lazy" onerror="this.remove()"></div>
+  <div class="hero"><span class="emoji">🕊️</span><img src="pictures/station2.jpeg" alt="Kriegerdenkmal am Hauptplatz" onerror="fb(this)"></div>
   <p class="teaser">Hier wird Geschichte persönlich: Jeder Name auf dem Denkmal gehörte zu einem Peitinger.</p>
   <div class="chips"><span class="chip">⏱️ ca. 10 Min.</span><span class="chip">Gedenkort</span><span class="chip">Am Hauptplatz</span></div>
   <details class="acc" open><summary><span class="ai">📖</span>Das erwartet dich hier</summary><div class="ab"><p>Die Gedenkstätte nennt die Namen aller im 1. und 2. Weltkrieg gefallenen Männer aus Peiting – „Den Toten zur Ehr“. Sie liegt mitten am Hauptplatz, nahe der Pfarrkirche.</p></div></details>
@@ -24,7 +25,7 @@
   <section class="weg">
     <h2>🧭 Weiter geht’s</h2>
     <!-- Kartenbild: pictures/weg2.jpeg hochladen, erscheint automatisch -->
-    <div class="mapimg"><img src="pictures/weg2.jpeg" alt="Karte zur nächsten Station" loading="lazy" onerror="this.parentNode.remove()"></div>
+    <div class="mapimg"><img src="pictures/weg2.jpeg" alt="Karte zur nächsten Station" onerror="fb(this,1)"></div>
     <p>Nur wenige Schritte – die Pfarrkirche St. Michael liegt ebenfalls am Hauptplatz.</p>
     <!-- Wegbeschreibung hier ergänzen -->
   </section>
