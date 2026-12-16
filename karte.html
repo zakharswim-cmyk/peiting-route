@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karte &amp; Standort – Peiting</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+#map{height:55vh;min-height:320px;border-radius:20px;box-shadow:0 8px 22px rgba(13,59,130,.25);z-index:0}
+.pin{background:var(--blau);color:#fff;border:3px solid #fff;border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.status-box{background:#fff;border-radius:16px;padding:14px 16px;margin-bottom:14px;box-shadow:0 2px 8px rgba(13,59,130,.08)}
+.status-box button{margin-top:8px;background:var(--blau);color:#fff;border:0;border-radius:24px;padding:10px 18px;font-weight:700;font-size:1rem}
+.liste{list-style:none;margin:14px 0 0;padding:0}
+.liste li{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:10px 12px;margin-bottom:8px;box-shadow:0 2px 8px rgba(13,59,130,.08)}
+.liste b{width:32px;height:32px;border-radius:50%;background:var(--blau);color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.liste span{flex:1;font-weight:600;color:var(--dunkel)}.liste small{display:block;color:var(--grau);font-weight:400}
+.liste a,.popup a{background:var(--hell);color:var(--dunkel);text-decoration:none;font-weight:700;font-size:.85rem;padding:8px 12px;border-radius:18px;white-space:nowrap}
+.popup a.go{background:var(--blau);color:#fff;display:inline-block;margin:6px 6px 0 0}
+</style>
+</head>
+<body>
+<header class="kopf">
+  <div class="route">Glocken, Geschichte und Gelato</div>
+  <h1>Karte &amp; Standort</h1>
+</header>
+<main>
+  <div class="status-box" id="status">📍 Standort wird ermittelt …</div>
+  <div id="map"></div>
+  <ol class="liste" id="liste"></ol>
+</main>
+<nav class="leiste"><a class="zurueck" href="index.html">← Start</a><a class="weiter" href="station1.html">Tour starten →</a></nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+// Koordinaten fest eintragen: c:[Breite,Länge] – sonst sucht die Seite die Station selbst über OpenStreetMap.
+var ST=[
+{n:1,t:"Café Central Bistro Bar",q:"Café Central Peiting",c:null},
+{n:2,t:"Kriegerdenkmal am Hauptplatz",q:"Kriegerdenkmal Peiting",c:null},
+{n:3,t:"Pfarrkirche St. Michael",q:"Pfarrkirche St. Michael Peiting",c:null},
+{n:4,t:"Mariengrotte (Lourdes-Grotte)",q:"Lourdesgrotte Peiting",c:null},
+{n:5,t:"Vertriebenenkapelle",q:"Vertriebenenkapelle Peiting",c:null},
+{n:6,t:"Gumpen Dorfweiher",q:"Gumpen Peiting",c:null},
+{n:7,t:"Museum im Klösterle",q:"Museum im Klösterle Peiting",c:null},
+{n:8,t:"Eisdiele Pinocchio",q:"Eisdiele Pinocchio Peiting",c:null}];
+var HP=[47.79623,10.920695],me=null,meM=null,markers={},cache={};
+try{cache=JSON.parse(localStorage.getItem("peitingGeo")||"{}")}catch(e){}
+var map=L.map("map").setView(HP,15);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(map);
+function dist(a,b){var r=Math.PI/180,x=(b[0]-a[0])*r,y=(b[1]-a[1])*r,h=Math.sin(x/2)*Math.sin(x/2)+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(y/2)*Math.sin(y/2);return 12742000*Math.asin(Math.sqrt(h))}
+function fmt(m){return m<1000?Math.round(m/10)*10+" m":(m/1000).toFixed(1).replace(".",",")+" km"}
+function route(s){return "https://www.google.com/maps/dir/?api=1&travelmode=walking&destination="+encodeURIComponent(s.c?s.c[0]+","+s.c[1]:s.q)}
+function dtxt(s){return me&&s.c?fmt(dist(me,s.c))+" von dir entfernt":(s.c?"":"Position wird gesucht …")}
+function render(){
+  var l=document.getElementById("liste");l.innerHTML="";
+  ST.forEach(function(s){
+    var li=document.createElement("li");
+    li.innerHTML='<b>'+s.n+'</b><span>'+s.t+'<small>'+dtxt(s)+'</small></span><a href="'+route(s)+'" target="_blank" rel="noopener">Route</a>';
+    l.appendChild(li);
+    if(s.c&&!markers[s.n]){
+      markers[s.n]=L.marker(s.c,{icon:L.divIcon({className:"",html:'<div class="pin">'+s.n+'</div>',iconSize:[30,30]})}).addTo(map)
+      .bindPopup('<div class="popup"><strong>'+s.n+'. '+s.t+'</strong><br><a class="go" href="'+route(s)+'" target="_blank" rel="noopener">Route starten</a><a href="station'+s.n+'.html">Zur Station</a></div>');
+    }
+  });
+  if(me){var n=ST.filter(function(s){return s.c}).sort(function(a,b){return dist(me,a.c)-dist(me,b.c)})[0];
+    if(n)document.getElementById("status").innerHTML="📍 Dein Standort wird angezeigt.<br><strong>Nächste Station: "+n.n+". "+n.t+"</strong> ("+fmt(dist(me,n.c))+")";}
+}
+function fit(){var p=[];ST.forEach(function(s){if(s.c)p.push(s.c)});if(me)p.push(me);if(p.length>1)map.fitBounds(p,{padding:[30,30]})}
+function ask(){
+  var st=document.getElementById("status");
+  if(!navigator.geolocation){st.innerHTML="Dein Gerät unterstützt keine Standortbestimmung. Die Karte und die Routen funktionieren trotzdem.";return}
+  st.innerHTML="📍 Standort wird ermittelt …";var first=true;
+  navigator.geolocation.watchPosition(function(p){
+    me=[p.coords.latitude,p.coords.longitude];
+    if(meM)meM.setLatLng(me);else meM=L.circleMarker(me,{radius:9,color:"#fff",weight:3,fillColor:"#e53935",fillOpacity:1}).addTo(map).bindPopup("Du bist hier");
+    render();if(first){first=false;fit()}
+  },function(){
+    st.innerHTML='Standort nicht freigegeben. Die Karte und die Routen funktionieren trotzdem.<br><button onclick="ask()">Erneut versuchen</button>';
+  },{enableHighAccuracy:true,maximumAge:10000});
+}
+function wait(ms){return new Promise(function(r){setTimeout(r,ms)})}
+async function find(){
+  for(var i=0;i<ST.length;i++){var s=ST[i];if(s.c)continue;
+    if(cache[s.n]){s.c=cache[s.n];render();continue}
+    try{
+      var r=await fetch("https://nominatim.openstreetmap.org/search?format=json&limit=1&bounded=1&viewbox=10.88,47.82,10.97,47.77&q="+encodeURIComponent(s.q));
+      var j=await r.json();
+      if(j[0]){s.c=[+j[0].lat,+j[0].lon];cache[s.n]=s.c;try{localStorage.setItem("peitingGeo",JSON.stringify(cache))}catch(e){}render()}
+    }catch(e){}
+    await wait(1100);
+  }
+  fit();
+}
+render();ask();find();
+</script>
+</body>
+</html>
